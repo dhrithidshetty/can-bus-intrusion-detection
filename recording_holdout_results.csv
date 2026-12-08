@@ -1,0 +1,25 @@
+held_out_attack,protocol,model,test_set,threshold,frames,positives,true_positives,false_positives,recall,fpr,f1,average_precision,false_positive_frames_per_min
+dos,Target recording excluded,Decision stump,target_test,0.985505,196973,99754,0,0,0.000000,0.000000,0.000000,0.506435,0.000000
+dos,Target recording excluded,Decision stump,clean_test,0.985505,710820,0,0,0,,0.000000,,,0.000000
+dos,Target recording excluded,Random forest,target_test,0.982855,196973,99754,0,0,0.000000,0.000000,0.000000,0.719998,0.000000
+dos,Target recording excluded,Random forest,clean_test,0.982855,710820,0,0,0,,0.000000,,,0.000000
+dos,Target normal frames included,Decision stump,target_test,0.969042,196973,99754,0,0,0.000000,0.000000,0.000000,0.506435,0.000000
+dos,Target normal frames included,Decision stump,clean_test,0.969042,710820,0,0,0,,0.000000,,,0.000000
+dos,Target normal frames included,Random forest,target_test,0.989033,196973,99754,0,0,0.000000,0.000000,0.000000,0.504692,0.000000
+dos,Target normal frames included,Random forest,clean_test,0.989033,710820,0,0,0,,0.000000,,,0.000000
+fuzzy,Target recording excluded,Decision stump,target_test,0.983866,177597,66917,0,0,0.000000,0.000000,0.000000,0.522738,0.000000
+fuzzy,Target recording excluded,Decision stump,clean_test,0.983866,710820,0,0,0,,0.000000,,,0.000000
+fuzzy,Target recording excluded,Random forest,target_test,0.009462,177597,66917,66915,30785,0.999970,0.278144,0.812978,0.891351,16494.100419
+fuzzy,Target recording excluded,Random forest,clean_test,0.009462,710820,0,0,36824,,0.051805,,,7097.774986
+fuzzy,Target normal frames included,Decision stump,target_test,0.955681,177597,66917,0,0,0.000000,0.000000,0.000000,0.376791,0.000000
+fuzzy,Target normal frames included,Decision stump,clean_test,0.955681,710820,0,0,0,,0.000000,,,0.000000
+fuzzy,Target normal frames included,Random forest,target_test,0.009990,177597,66917,7414,2055,0.110794,0.018567,0.194119,0.420142,1101.035451
+fuzzy,Target normal frames included,Random forest,clean_test,0.009990,710820,0,0,28945,,0.040721,,,5579.108651
+imp,Target recording excluded,Decision stump,target_test,0.957616,298641,1675,0,0,0.000000,0.000000,0.000000,0.007319,0.000000
+imp,Target recording excluded,Decision stump,clean_test,0.957616,710820,0,0,0,,0.000000,,,0.000000
+imp,Target recording excluded,Random forest,target_test,0.986581,298641,1675,0,0,0.000000,0.000000,0.000000,1.000000,0.000000
+imp,Target recording excluded,Random forest,clean_test,0.986581,710820,0,0,0,,0.000000,,,0.000000
+imp,Target normal frames included,Decision stump,target_test,0.972766,298641,1675,0,0,0.000000,0.000000,0.000000,0.052152,0.000000
+imp,Target normal frames included,Decision stump,clean_test,0.972766,710820,0,0,0,,0.000000,,,0.000000
+imp,Target normal frames included,Random forest,target_test,0.991862,298641,1675,0,0,0.000000,0.000000,0.000000,1.000000,0.000000
+imp,Target normal frames included,Random forest,clean_test,0.991862,710820,0,0,0,,0.000000,,,0.000000

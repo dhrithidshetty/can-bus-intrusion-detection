@@ -1,0 +1,19 @@
+venv/
+__pycache__/
+.DS_Store
+.vscode/
+
+# dataset files (download from IEEE DataPort, do not commit)
+*_dataset.txt
+
+# large generated data files
+*.csv
+*.pkl
+
+# PDFs (synopsis, drafts)
+*.pdf
+
+# but keep the small result tables
+!*_results.csv
+!summary_across_attacks.csv
+!dataset_overview.csv

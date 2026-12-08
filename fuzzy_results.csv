@@ -1,0 +1,17 @@
+features,model,precision,recall,f1,roc_auc,FPR,FNR,us_per_msg
+1_full,LogisticReg,0.8885,0.991,0.9369,0.9775,0.0752,0.009,0.366
+1_full,DecisionTree,0.9999,0.9999,0.9999,0.9999,0.0001,0.0001,0.1832
+1_full,RandomForest,0.9984,1.0,0.9992,1.0,0.0009,0.0,1.4444
+1_full,GradBoost,1.0,1.0,1.0,1.0,0.0,0.0,2.8299
+2_context,LogisticReg,0.8888,0.9849,0.9344,0.9679,0.0745,0.0151,0.2027
+2_context,DecisionTree,0.889,0.9985,0.9406,0.9693,0.0754,0.0015,0.152
+2_context,RandomForest,0.8888,0.9998,0.941,0.9704,0.0756,0.0002,1.7937
+2_context,GradBoost,0.8888,0.9997,0.941,0.9706,0.0756,0.0003,2.6103
+3_context_novelty,LogisticReg,0.8879,0.9938,0.9379,0.9685,0.0759,0.0062,0.2114
+3_context_novelty,DecisionTree,0.889,0.9984,0.9405,0.9693,0.0754,0.0016,0.1496
+3_context_novelty,RandomForest,0.8888,0.9998,0.9411,0.9703,0.0756,0.0002,1.7082
+3_context_novelty,GradBoost,0.8888,0.9999,0.9411,0.9706,0.0756,0.0001,2.9325
+4_timing_only,LogisticReg,0.5616,0.0606,0.1094,0.6441,0.0286,0.9394,0.062
+4_timing_only,DecisionTree,0.6241,0.5794,0.6009,0.7909,0.2109,0.4206,0.1139
+4_timing_only,RandomForest,0.6392,0.5197,0.5733,0.7919,0.1774,0.4803,1.7156
+4_timing_only,GradBoost,0.6278,0.6141,0.6209,0.7977,0.2201,0.3859,3.0656

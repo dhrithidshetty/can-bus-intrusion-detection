@@ -1,0 +1,8 @@
+stage,top_k,macro_f1,f1_normal,f1_dos,f1_fuzzy,f1_imp,features,selected
+validation,2,0.744077,0.970349,1.000000,0.810007,0.195953,"id_count_win, bytes_changed_lag2",False
+validation,3,0.794778,0.988630,1.000000,0.908629,0.281853,"id_count_win, bytes_changed_lag2, n_zero_bytes",False
+validation,5,0.982436,0.991490,1.000000,0.938253,1.000000,"id_count_win, bytes_changed_lag2, n_zero_bytes, byte_mean, bytes_changed",True
+validation,8,0.982797,0.991672,1.000000,0.939516,1.000000,"id_count_win, bytes_changed_lag2, n_zero_bytes, byte_mean, bytes_changed, payload_entropy, n_unique_bytes, byte_std",False
+validation,13,0.982790,0.991669,1.000000,0.939491,1.000000,"id_count_win, bytes_changed_lag2, n_zero_bytes, byte_mean, bytes_changed, payload_entropy, n_unique_bytes, byte_std, dt_same_id, dt_prev, win_std_dt, win_mean_dt, dlc",False
+test,5,0.982879,0.991479,1.000000,0.940039,1.000000,"id_count_win, bytes_changed_lag2, n_zero_bytes, byte_mean, bytes_changed",True
+test,13,0.983177,0.991632,1.000000,0.941074,1.000000,"id_count_win, bytes_changed_lag2, n_zero_bytes, byte_mean, bytes_changed, payload_entropy, n_unique_bytes, byte_std, dt_same_id, dt_prev, win_std_dt, win_mean_dt, dlc",False

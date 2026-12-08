@@ -1,0 +1,13 @@
+attack,method,recall,FPR,precision,f1,roc_auc,pr_auc
+dos,IsolationForest (normal-only),0.0001,0.0101,0.0061,0.0001,0.9637,0.8984
+dos,Autoencoder (normal-only),1.0,0.006,0.9942,0.9971,1.0,1.0
+fuzzy,IsolationForest (normal-only),0.0338,0.0215,0.4873,0.0632,0.8688,0.6728
+fuzzy,Autoencoder (normal-only),0.0227,0.02,0.4064,0.043,0.7425,0.5393
+imp,IsolationForest (normal-only),0.0,0.0,0.0,0.0,0.9993,0.9084
+imp,Autoencoder (normal-only),0.1463,0.004,0.1699,0.1572,0.9768,0.2413
+dos,"RF, attack UNSEEN in training",0.0,0.0,0.0,0.0,0.4927,0.5127
+dos,"RF, attack seen in training",1.0,0.0,1.0,1.0,1.0,1.0
+fuzzy,"RF, attack UNSEEN in training",0.0,0.0,0.0,0.0,0.5097,0.3882
+fuzzy,"RF, attack seen in training",0.9997,0.0756,0.8888,0.941,0.9701,0.9207
+imp,"RF, attack UNSEEN in training",0.9254,0.0,1.0,0.9612,1.0,1.0
+imp,"RF, attack seen in training",1.0,0.0,1.0,1.0,1.0,1.0

@@ -1,0 +1,5 @@
+dataset,messages,duration_s,unique_IDs,msgs_per_s,attack_msgs,attack_%
+Attack-free,2369398,1037.6,45,2284,0,0.0
+DoS,656579,306.3,46,2144,335624,51.12
+Fuzzy,591990,347.3,45,1704,214483,36.23
+Impersonation,995472,482.6,45,2063,5697,0.57
